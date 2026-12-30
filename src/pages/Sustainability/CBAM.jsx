@@ -212,7 +212,7 @@ const credentials = [
     icon: FiCheckCircle,
     text: (
       <>
-        <span className="font-semibold text-green">40%</span> lower
+        <span className="font-semibold text-green">~80%</span> lower
         emissions than conventional industry benchmarks.
       </>
     ),
@@ -250,9 +250,9 @@ const credentials = [
       <>
         Emission intensity reported at{' '}
         <span className="font-semibold text-green">0.395 tCO₂e</span> per tonne
-        for the Steel Division and{' '}
-        <span className="font-semibold text-green">0.065 tCO₂e</span> per tonne
-        for the Infra Division.
+        for the Steel Division.
+        {/* <span className="font-semibold text-green">0.065 tCO₂e</span> per tonne
+        for the Infra Division. */}
       </>
     ),
   },

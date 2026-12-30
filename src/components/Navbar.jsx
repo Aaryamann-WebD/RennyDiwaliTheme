@@ -70,9 +70,10 @@ const Navbar = () => {
       links: [
         { name: 'Green Steel', path: GREEN_STEEL_PDF_URL, isExternal: true },
         { name: 'ESG', path: '/sustainability' },
-        { name: 'CBAM', path: '/cbam' },
+        // { name: 'CBAM', path: '/cbam' },
       ],
     },
+    {title: 'CBAM', path: '/cbam'},
     {
       title: 'Media',
       links: [
@@ -114,6 +115,7 @@ const Navbar = () => {
           alt="Renny Logo"
           width="217"
           height="175"
+          decoding="async"
           className="h-20 w-auto cursor-pointer rounded-md p-2"
         />
       </Link>
@@ -279,11 +281,11 @@ const Navbar = () => {
                 ESG
               </Link>
             </li>
-            <li>
+            {/* <li>
               <Link to="/cbam" className="dropdown-item">
                 CBAM
               </Link>
-            </li>
+            </li> */}
             <li>
               <a
                 href={GREEN_STEEL_PDF_URL}
@@ -295,6 +297,15 @@ const Navbar = () => {
               </a>
             </li>
           </ul>
+        </li>
+                {/* CBAM */}
+        <li>
+          <Link
+            to="/cbam"
+            className="hover:bg-blue hover:text-white px-4 py-3 rounded-xl"
+          >
+            CBAM
+          </Link>
         </li>
 
         {/* Media */}
@@ -357,8 +368,9 @@ const Navbar = () => {
             <img
               src={greatPlace}
               alt="Great Place to Work"
-              width={240}
-              height={360}
+              width={112}
+              height={168}
+              decoding="async"
               className={`w-full h-auto ${isScrolled ? 'mt-43 scale-175 ' : ''}`}
             />
           </div>
