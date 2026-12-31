@@ -55,6 +55,9 @@ const Sustainability = lazy(
   () => import('./pages/Sustainability/Sustainability')
 );
 const CBAM = lazy(() => import('./pages/Sustainability/CBAM.jsx'));
+const RenewableEnergy = lazy(
+  () => import('./pages/Sustainability/RenewableEnergy.jsx')
+);
 
 /* Media */
 const News = lazy(() => import('./pages/Media/News'));
@@ -236,6 +239,7 @@ const App = () => {
             <Route path="/sustainability" element={<Sustainability />} />
             <Route path="/green-steel" element={<GreenSteel />} />
             <Route path="/cbam" element={<CBAM />} />
+            <Route path="/renewable-energy" element={<RenewableEnergy />} />
 
             {/* Media */}
             <Route path="/news-room" element={<News />} />

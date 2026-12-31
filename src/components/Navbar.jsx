@@ -70,6 +70,7 @@ const Navbar = () => {
       links: [
         { name: 'Green Steel', path: GREEN_STEEL_PDF_URL, isExternal: true },
         { name: 'ESG', path: '/sustainability' },
+        { name: 'Renewable Energy', path: '/renewable-energy' },
         // { name: 'CBAM', path: '/cbam' },
       ],
     },
@@ -281,6 +282,11 @@ const Navbar = () => {
                 ESG
               </Link>
             </li>
+            <li>
+  <Link to="/renewable-energy" className="dropdown-item">
+    Renewable Energy
+  </Link>
+</li>
             {/* <li>
               <Link to="/cbam" className="dropdown-item">
                 CBAM
